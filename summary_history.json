@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "date": "2026-03-29 22:43:27",
+    "source": "Pasted Text",
+    "summary": "## दैनिक जलयोजन का महत्व\n-पर्याप्त पानी पीना आपके शरीर को सर्वोत्तम तरीके से काम करने के लिए सबसे सरल लेकिन सबसे प्रभावी तरीकों में से एक है। - यहां तक ​​कि हल्के निर्जलीकरण से भी थकान महसूस हो सकती है। ## शारीरिक और मानसिक लाभ\n- जब आप अच्छी तरह से हाइड्रेटेड होते हैं, तो आपका मस्तिष्क अधिक सतर्क होता है, और आपको \"ब्रेन फ़ॉग\" या ध्यान केंद्रित करने में कठिनाई का अनुभव होने की संभावना कम होती है। ## हाइड्रेटेड रहने के आसान तरीके\n- अगर आपको सादा पानी पीना मुश्किल लगता है, तो इसे और अधिक आनंददायक बनाने के कई तरीके हैं। - एक और बढ़िया टिप है तरबूज, संतरे और स्ट्रॉबेरी जैसे पानी से भरपूर खाद्य पदार्थ खाना।",
+    "keywords": "🔑 कीवर्ड: शरीर की कार्यप्रणाली, हल्का निर्जलीकरण, पीना, सादा पानी, मस्तिष्क कोहरा, थकान, ध्यान केंद्रित करने में कठिनाई, पानी, सरलतम, प्रभावी",
+    "stats": "📊 Original  : 220 words\n🎯 Requested : 100 words\n✅ Sections  : 3\n🤖 Models:\n  • The Importance of Daily Hydration: DistilBART (F1: 0.5881)\n  • Physical and Mental Benefits: DistilBART (F1: 0.5423)\n  • Easy Ways to Stay Hydrated: T5-Small (F1: 0.4982)\n🔤 Output Language: Hindi 🇮🇳"
+  },
+  {
+    "id": 2,
+    "date": "2026-05-06 15:27:08",
+    "source": "Pasted Text",
+    "summary": "A modern ethical framework recognizes that animals possess intrinsic value independent of their usefulness to humanity . Each creature, from the smallest insect to the largest marine mammal, plays a vital role in the intricate web of life . Treating animals with dignity involves more than just the absence of cruelty  The mistreatment of animals often has cascading effects on human health and environmental stability, says author . By fostering a culture of respect, we encourage biodiversity and ensure that future generations can inherit a world that is vibrant and biologically diverse . Such respect is a reflection of our own humanity.",
+    "keywords": "🔑 Keywords: treating animals, marine mammal, environmental stability, biologically diverse, modern ethical, ethical framework, framework recognizes, possess intrinsic, smallest insect, largest marine",
+    "stats": "📊 Original  : 281 words\n🎯 Requested : 100 words\n✅ Actual    : 102 words\n🤖 Best Model: DistilBART\n🏆 Accuracy  : 0.4548 ROUGE Score\n🔤 Output Language: English 🇬🇧"
+  },
+  {
+    "id": 3,
+    "date": "2026-05-06 18:35:26",
+    "source": "Pasted Text",
+    "summary": "1. Companies are embedding generative AI into content creation, coding, and customer support .\n2. It is no longer just a novelty but a productivity engine that accelerates decision-making and workflow automation .\n3. The most striking trend is the rise of autonomous AI agents, which act like digital coworkers capable of Artificial intelligence in 2026 is at a turning point: it is no longer just about smarter chatbots or flashy demos .\n4. Model wars intensify  \nOpenAI, Google, Anthropic, and Chinese labs are competing fiercely.",
+    "keywords": "🔑 Keywords: model wars, artificial intelligence, chinese labs, content creation, customer support, workflow automation, turning point, flashy demos, intensify openai, competing fiercely",
+    "stats": "📊 Original  : 346 words\n🎯 Requested : 80 words\n✅ Actual    : 82 words\n🤖 Best Model: DistilBART\n🏆 Accuracy  : 0.3773 ROUGE Score\n🔤 Output Language: English 🇬🇧"
+  },
+  {
+    "id": 4,
+    "date": "2026-05-06 18:38:09",
+    "source": "Pasted Text",
+    "summary": "Artificial intelligence in 2026 has become one of the most transformative forces shaping society, business, and governance. It is no longer seen as a futuristic experiment but as a practical tool embedded in everyday life, from education and healthcare to finance and entertainment. Companies are increasingly relying on generative AI to automate content creation, streamline customer support, and accelerate coding, while autonomous AI agents are emerging as digital coworkers capable of planning, executing, and coordinating complex tasks across multiple systems.",
+    "keywords": "🔑 Keywords: artificial intelligence, shaping society, transformative forces, forces shaping, business, artificial, society, governance, everyday life, futuristic experiment",
+    "stats": "📊 Original  : 211 words\n🎯 Requested : 80 words\n✅ Actual    : 80 words\n🤖 Best Model: T5-Small\n🏆 Accuracy  : 0.5272 ROUGE Score\n🔤 Output Language: English 🇬🇧"
+  }
+]

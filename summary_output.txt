@@ -1,0 +1,11 @@
+==================================================
+     HYBRID TEXT SUMMARIZER OUTPUT
+==================================================
+
+SUMMARY:
+--------------------------------------------------
+As the U.S.-Israel war against Iran rages, India’s western frontiers have flared up, intensified by recent clashes between Pakistan and Afghanistan forces on the Durand Line. On Tuesday, Pakistani airstrikes tragically killed at least 400 Afghans at a drug treatment and rehabilitation centre. Pakistan, which has accused the Taliban administration of harbouring the Tehreek-e-Taliban Pakistan (TTP) and supporting its terror attacks on Pakistan, denied Afghanistan’s accusations, claiming that its strikes had only targeted “military installations”. Despite the denial, it is clear from visuals that the Omid Rehabilitation Facility in Kabul was destroyed.
+
+KEYWORDS:
+--------------------------------------------------
+🔑 Keywords: durand line, iran rages, israel war, western frontiers, recent clashes, afghanistan forces, pakistan, israel, india, line
